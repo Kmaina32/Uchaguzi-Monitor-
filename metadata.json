@@ -1,0 +1,9 @@
+{
+  "name": "Uchaguzi Monitor - Kenya",
+  "description": "A comprehensive independent election monitoring system for Kenya featuring real-time PVT, incident reporting, and public transparency.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
